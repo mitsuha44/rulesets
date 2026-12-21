@@ -1,2 +1,8 @@
 com.roblox.client
 com.supercell.brawlstars
+com.supercell.boombeach
+com.supercell.squad
+com.nianticlabs.pokemongo
+com.activision.callofduty.shooter
+com.ea.gp.fifamobile
+com.epicgames.fortnite
