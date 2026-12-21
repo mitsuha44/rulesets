@@ -1,4 +1,5 @@
 com.openai.chatgpt
+com.openai.sora
 com.anthropic.claude
 com.google.android.apps.bard
 ai.x.grok
@@ -7,3 +8,7 @@ com.microsoft.office.officehubrow
 com.microsoft.copilot
 ai.mistral.chat
 com.google.android.apps.labs.language.tailwind
+ai.character.app
+com.poe.android
+io.elevenlabs.readerapp
+com.suno.android
