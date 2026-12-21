@@ -65,11 +65,13 @@ include-package:
 - com.imo.android.imoim
 - com.instagram.android
 - com.instagram.barcelona
+- com.instagram.lite
 - com.kinopub
 - com.lastpass.lpandroid
 - com.linkedin.android
 - com.loudtalks
 - com.media.zona
+- com.medium.reader
 - com.microsoft.copilot
 - com.microsoft.office.officehubrow
 - com.microsoft.office.outlook
@@ -81,6 +83,7 @@ include-package:
 - com.onepassword.android
 - com.openai.chatgpt
 - com.openai.sora
+- com.patreon.android
 - com.poe.android
 - com.privateinternetaccess.android
 - com.psiphon3
@@ -90,6 +93,7 @@ include-package:
 - com.sec.android.app.sbrowser
 - com.snapchat.android
 - com.spotify.music
+- com.ss.android.ugc.trill
 - com.suno.android
 - com.supercell.boombeach
 - com.supercell.brawlstars
@@ -163,6 +167,7 @@ include-package:
 - org.torproject.android
 - org.torproject.torbrowser
 - proton.android.pass
+- tv.twitch.android.app
 - us.zoom.videomeetings
 - watch.kino
 - xyz.blueskyweb.app
