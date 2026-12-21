@@ -14,3 +14,11 @@ ch.threema.app
 com.wire
 xyz.blueskyweb.app
 org.joinmastodon.android
+jp.naver.line.android
+com.imo.android.imoim
+com.loudtalks
+org.briarproject.briar.android
+cx.ring
+us.zoom.videomeetings
+com.microsoft.teams
+com.Slack
