@@ -8,6 +8,7 @@ include-package:
 - app.revanced.android.youtube
 - app.vanadium.browser
 - app.vanadium.webview
+- bbc.mobile.news.ww
 - ch.protonmail.android
 - ch.protonvpn.android
 - ch.threema.app
@@ -64,6 +65,7 @@ include-package:
 - com.google.android.youtube
 - com.google.android.youtube.tv
 - com.grammarly.android.keyboard
+- com.guardian
 - com.happproxy
 - com.hulu.plus
 - com.imo.android.imoim
@@ -84,6 +86,7 @@ include-package:
 - com.netflix.mediaclient
 - com.nianticlabs.pokemongo
 - com.nordvpn.android
+- com.nytimes.android
 - com.onepassword.android
 - com.openai.chatgpt
 - com.openai.sora
