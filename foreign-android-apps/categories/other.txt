@@ -4,6 +4,11 @@ notion.id
 com.figma.mirror
 com.canva.editor
 com.crunchyroll.crunchyroid
-com.supercell.clashofclans
-com.supercell.clashroyale
-com.supercell.hayday
+com.duolingo
+com.grammarly.android.keyboard
+com.realtimeboard
+com.upwork.android.apps.main
+com.airbnb.android
+com.booking
+com.adobe.lrmobile
+com.adobe.psmobile
