@@ -36,7 +36,6 @@ include-package:
 - com.facebook.orca
 - com.figma.mirror
 - com.futo.platformer
-- com.futo.platformplayer
 - com.github.dyhkwong.sagernet
 - com.github.libretube
 - com.google.android.apps.bard
