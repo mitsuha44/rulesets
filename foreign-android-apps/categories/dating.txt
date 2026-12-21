@@ -1,1 +1,5 @@
 com.tinder
+com.bumble.app
+com.badoo.mobile
+co.hinge.app
+com.grindrapp.android
