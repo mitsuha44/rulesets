@@ -8,4 +8,3 @@ com.wbd.stream
 com.disney.disneyplus
 com.kinopub
 watch.kino
-com.futo.platformplayer
