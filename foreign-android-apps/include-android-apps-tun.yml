@@ -13,6 +13,7 @@ include-package:
 - ch.protonvpn.android
 - ch.threema.app
 - chat.simplex.app
+- co.hinge.app
 - com.Slack
 - com.activision.callofduty.shooter
 - com.adobe.lrmobile
@@ -24,9 +25,11 @@ include-package:
 - com.android.vending
 - com.anthropic.claude
 - com.aspiro.tidal
+- com.badoo.mobile
 - com.bandcamp.android
 - com.booking
 - com.brave.browser
+- com.bumble.app
 - com.callpod.android_apps.keeper
 - com.canva.editor
 - com.cbs.app
@@ -65,6 +68,7 @@ include-package:
 - com.google.android.youtube
 - com.google.android.youtube.tv
 - com.grammarly.android.keyboard
+- com.grindrapp.android
 - com.guardian
 - com.happproxy
 - com.hulu.plus
