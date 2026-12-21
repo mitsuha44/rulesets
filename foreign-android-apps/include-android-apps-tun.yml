@@ -23,6 +23,7 @@ include-package:
 - com.android.vending
 - com.anthropic.claude
 - com.aspiro.tidal
+- com.bandcamp.android
 - com.booking
 - com.brave.browser
 - com.callpod.android_apps.keeper
@@ -92,6 +93,7 @@ include-package:
 - com.roblox.client
 - com.sec.android.app.sbrowser
 - com.snapchat.android
+- com.soundcloud.android
 - com.spotify.music
 - com.ss.android.ugc.trill
 - com.suno.android
