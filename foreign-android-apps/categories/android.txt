@@ -1,0 +1,6 @@
+com.android.vending
+com.google.android.play.games
+com.google.android.aicore
+com.google.android.as
+com.google.android.apps.chromecast.app
+com.android.providers.downloads
