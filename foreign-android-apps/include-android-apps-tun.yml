@@ -1,4 +1,5 @@
 include-package:
+- ai.character.app
 - ai.mistral.chat
 - ai.perplexity.app.android
 - ai.x.grok
@@ -60,12 +61,15 @@ include-package:
 - com.nordvpn.android
 - com.onepassword.android
 - com.openai.chatgpt
+- com.openai.sora
+- com.poe.android
 - com.psiphon3
 - com.reddit.frontpage
 - com.roblox.client
 - com.sec.android.app.sbrowser
 - com.snapchat.android
 - com.spotify.music
+- com.suno.android
 - com.supercell.brawlstars
 - com.supercell.clashofclans
 - com.supercell.clashroyale
@@ -95,6 +99,7 @@ include-package:
 - deezer.android.app
 - im.molly.app
 - im.vector.app
+- io.elevenlabs.readerapp
 - io.ente.photos.independent
 - io.filen.app
 - io.meduza.meduza
