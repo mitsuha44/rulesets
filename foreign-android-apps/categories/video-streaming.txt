@@ -8,3 +8,8 @@ com.wbd.stream
 com.disney.disneyplus
 com.kinopub
 watch.kino
+com.cbs.app
+com.peacocktv.peacockandroid
+com.hulu.plus
+com.dazn
+com.plexapp.android
