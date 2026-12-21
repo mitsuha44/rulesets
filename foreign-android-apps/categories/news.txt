@@ -1,3 +1,6 @@
 io.meduza.meduza
 com.media.zona
 de.spiegel.android.app.spon
+bbc.mobile.news.ww
+com.nytimes.android
+com.guardian
