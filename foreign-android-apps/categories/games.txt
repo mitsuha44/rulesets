@@ -6,3 +6,6 @@ com.nianticlabs.pokemongo
 com.activision.callofduty.shooter
 com.ea.gp.fifamobile
 com.epicgames.fortnite
+com.supercell.clashofclans
+com.supercell.clashroyale
+com.supercell.hayday
