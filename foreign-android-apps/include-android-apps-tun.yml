@@ -28,9 +28,11 @@ include-package:
 - com.brave.browser
 - com.callpod.android_apps.keeper
 - com.canva.editor
+- com.cbs.app
 - com.cloudflare.onedotonedotonedotone
 - com.crunchyroll.crunchyroid
 - com.dashlane
+- com.dazn
 - com.discord
 - com.disney.disneyplus
 - com.duckduckgo.mobile.android
@@ -63,6 +65,7 @@ include-package:
 - com.google.android.youtube.tv
 - com.grammarly.android.keyboard
 - com.happproxy
+- com.hulu.plus
 - com.imo.android.imoim
 - com.instagram.android
 - com.instagram.barcelona
@@ -85,6 +88,8 @@ include-package:
 - com.openai.chatgpt
 - com.openai.sora
 - com.patreon.android
+- com.peacocktv.peacockandroid
+- com.plexapp.android
 - com.poe.android
 - com.privateinternetaccess.android
 - com.psiphon3
