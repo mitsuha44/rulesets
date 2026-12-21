@@ -8,3 +8,8 @@ com.discord
 com.snapchat.android
 com.facebook.katana
 com.facebook.lite
+com.instagram.lite
+com.ss.android.ugc.trill
+tv.twitch.android.app
+com.patreon.android
+com.medium.reader
