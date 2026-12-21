@@ -21,18 +21,16 @@ jobs:
       - name: Generate output yml file
         run: |
           mkdir -p output
-          > output/raw.txt
 
-          # collect all txt files from your folder
-          find foreign-android-apps/categories -name "*.txt" -exec cat {} + > output/raw.txt
+          # collect, strip comments/whitespace, deduplicate
+          find foreign-android-apps/categories -name "*.txt" -print0 | sort -z \
+            | xargs -0 awk '{sub(/#.*/,""); gsub(/[ \t\r]/,""); if ($0!="") print}' \
+            | sort -u > output/clean.txt
 
-          # clean + deduplicate
-          cat output/raw.txt \
-            | sed 's/\r//' \
-            | sed '/^\s*$/d' \
-            | sort \
-            | uniq \
-            > output/clean.txt
+          # fail on invalid package names
+          if grep -vE '^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$' output/clean.txt; then
+            echo "Invalid package names above"; exit 1
+          fi
 
           # Build yml
           {
