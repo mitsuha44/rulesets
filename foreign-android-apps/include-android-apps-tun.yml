@@ -93,6 +93,9 @@ include-package:
 - com.suno.android
 - com.supercell.boombeach
 - com.supercell.brawlstars
+- com.supercell.clashofclans
+- com.supercell.clashroyale
+- com.supercell.hayday
 - com.supercell.squad
 - com.surfshark.vpnclient.android
 - com.tailscale.ipn
