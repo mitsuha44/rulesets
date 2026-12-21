@@ -3,6 +3,6 @@ app.revanced.android.apps.youtube.music
 org.schabi.newpipe
 com.github.libretube
 org.polymorphicshade.tubular
-com.futo.platformer
+com.futo.platformplayer
 com.teamsmart.videomanager.tv
 com.google.android.googlequicksearchbox
