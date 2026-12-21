@@ -13,6 +13,7 @@ include-package:
 - ch.threema.app
 - chat.simplex.app
 - com.Slack
+- com.activision.callofduty.shooter
 - com.amazon.avod.thirdpartyclient
 - com.android.chrome
 - com.anthropic.claude
@@ -25,7 +26,9 @@ include-package:
 - com.discord
 - com.disney.disneyplus
 - com.duckduckgo.mobile.android
+- com.ea.gp.fifamobile
 - com.ecosia.android
+- com.epicgames.fortnite
 - com.expressvpn.vpn
 - com.facebook.katana
 - com.facebook.lite
@@ -58,6 +61,7 @@ include-package:
 - com.microsoft.office.outlook
 - com.microsoft.teams
 - com.netflix.mediaclient
+- com.nianticlabs.pokemongo
 - com.nordvpn.android
 - com.onepassword.android
 - com.openai.chatgpt
@@ -70,10 +74,12 @@ include-package:
 - com.snapchat.android
 - com.spotify.music
 - com.suno.android
+- com.supercell.boombeach
 - com.supercell.brawlstars
 - com.supercell.clashofclans
 - com.supercell.clashroyale
 - com.supercell.hayday
+- com.supercell.squad
 - com.surfshark.vpnclient.android
 - com.teamsmart.videomanager.tv
 - com.tinder
