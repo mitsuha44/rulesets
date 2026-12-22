@@ -12,3 +12,4 @@ com.airbnb.android
 com.booking
 com.adobe.lrmobile
 com.adobe.psmobile
+org.breezyweather
