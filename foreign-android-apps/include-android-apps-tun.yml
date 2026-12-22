@@ -166,6 +166,7 @@ include-package:
 - network.loki.messenger
 - notion.id
 - org.amnezia.vpn
+- org.breezyweather
 - org.briarproject.briar.android
 - org.getlantern.lantern
 - org.joinmastodon.android
