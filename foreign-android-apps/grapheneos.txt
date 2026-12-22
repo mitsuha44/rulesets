@@ -1,0 +1,5 @@
+# GrapheneOS
+app.seamlessupdate.client     System Updater — обновления системы
+app.grapheneos.apps           Apps — магазин GrapheneOS: Vanadium, Camera, sandboxed Google Play и др.
+app.attestation.auditor       Auditor — удалённая проверка через attestation.app
+app.grapheneos.info           Info — новости и инструкции с сайта проекта
