@@ -3,9 +3,13 @@ include-package:
 - ai.mistral.chat
 - ai.perplexity.app.android
 - ai.x.grok
+- app.attestation.auditor
+- app.grapheneos.apps
+- app.grapheneos.info
 - app.hiddify.com
 - app.revanced.android.apps.youtube.music
 - app.revanced.android.youtube
+- app.seamlessupdate.client
 - app.vanadium.browser
 - app.vanadium.webview
 - bbc.mobile.news.ww
