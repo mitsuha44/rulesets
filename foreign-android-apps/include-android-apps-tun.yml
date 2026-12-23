@@ -159,6 +159,7 @@ include-package:
 - io.nekohasekai.sfa
 - it.belloworld.mercurygram
 - jp.naver.line.android
+- me.ash.reader
 - me.proton.android.drive
 - moe.nb4a
 - momo.gram
