@@ -4,3 +4,4 @@ de.spiegel.android.app.spon
 bbc.mobile.news.ww
 com.nytimes.android
 com.guardian
+me.ash.reader
