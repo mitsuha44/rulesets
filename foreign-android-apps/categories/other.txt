@@ -13,3 +13,4 @@ com.booking
 com.adobe.lrmobile
 com.adobe.psmobile
 org.breezyweather
+dev.imranr.obtanium
