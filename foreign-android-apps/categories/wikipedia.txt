@@ -1,0 +1,6 @@
+org.wikipedia
+org.wikipedia.beta
+org.wikipedia.alpha
+com.hicorenational.wikipedia
+org.greatfire.wikiunblocked
+org.greatfire.wikiunblocked.fdroid
