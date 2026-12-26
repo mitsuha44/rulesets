@@ -75,6 +75,7 @@ include-package:
 - com.grindrapp.android
 - com.guardian
 - com.happproxy
+- com.hicorenational.wikipedia
 - com.hulu.plus
 - com.imo.android.imoim
 - com.instagram.android
@@ -175,6 +176,8 @@ include-package:
 - org.breezyweather
 - org.briarproject.briar.android
 - org.getlantern.lantern
+- org.greatfire.wikiunblocked
+- org.greatfire.wikiunblocked.fdroid
 - org.joinmastodon.android
 - org.mozilla.firefox
 - org.outline.android.client
@@ -187,6 +190,9 @@ include-package:
 - org.thunderdog.challegram
 - org.torproject.android
 - org.torproject.torbrowser
+- org.wikipedia
+- org.wikipedia.alpha
+- org.wikipedia.beta
 - proton.android.pass
 - tv.twitch.android.app
 - us.zoom.videomeetings
